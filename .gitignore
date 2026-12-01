@@ -12,7 +12,7 @@
 /.phpunit.cache
 /.vscode
 /.zed
-/auth.json
+auth.json
 /node_modules
 /public/build
 /public/fonts-manifest.dev.json
@@ -25,3 +25,8 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+bootstrap/compiled.php
+app/storage/
+public_html/storage
+public_html/hot
+/.vagrant
